@@ -1,0 +1,196 @@
+[gd_scene load_steps=39 format=3 uid="uid://cqi7dswxsrwe4"]
+
+[ext_resource type="Script" uid="uid://b7w7p6eykse03" path="res://MainMenu/menu.gd" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://c3fpvw4dhs6to" path="res://Resource/Menu/menu1.jpg" id="2_jspdm"]
+[ext_resource type="Texture2D" uid="uid://cpduxl513ikua" path="res://Resource/Button/MenuButton.svg" id="2_ouk20"]
+[ext_resource type="Texture2D" uid="uid://dufain7drui0x" path="res://Resource/Menu/menu2.jpg" id="3_oxnod"]
+[ext_resource type="Texture2D" uid="uid://7l7iytkkf5vb" path="res://Resource/Menu/menu3.jpg" id="4_gd0jp"]
+[ext_resource type="Texture2D" uid="uid://vhg8hb76i6yt" path="res://Resource/Menu/menu4.jpg" id="5_4ndjb"]
+[ext_resource type="Texture2D" uid="uid://ueu6njna45sh" path="res://Resource/Menu/menu5.jpg" id="6_3ls4m"]
+[ext_resource type="Texture2D" uid="uid://cdoadyvhrwmwf" path="res://Resource/Menu/menu6.jpg" id="7_5h80m"]
+[ext_resource type="Texture2D" uid="uid://befgghgsomkla" path="res://Resource/Menu/menu7.jpg" id="8_w25hu"]
+[ext_resource type="Texture2D" uid="uid://c5dur0oqksa6d" path="res://Resource/Menu/menu8.jpg" id="9_td6mg"]
+[ext_resource type="Texture2D" uid="uid://vgcsivorsff7" path="res://Resource/Menu/menu9.jpg" id="10_guify"]
+[ext_resource type="Texture2D" uid="uid://bgbcittacqhbc" path="res://Resource/Menu/menu10.jpg" id="11_oil5j"]
+[ext_resource type="Texture2D" uid="uid://deow055p31pou" path="res://Resource/Menu/menu11.jpg" id="12_8uog0"]
+[ext_resource type="Texture2D" uid="uid://b147uxp1gei5h" path="res://Resource/Menu/menu12.jpg" id="13_k5x1w"]
+[ext_resource type="FontFile" uid="uid://0c8vge0uwk47" path="res://Resource/Font/alagard-12px-unicode.ttf" id="14_n8gyp"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rkpqm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_jspdm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_oxnod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gd0jp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4ndjb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3ls4m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5h80m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_w25hu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_td6mg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_guify")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_oil5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8uog0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_k5x1w")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h3ysa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p36rn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rd5mc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k8pvj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jtv0f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qfkju"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_n8gyp"]
+texture = ExtResource("2_ouk20")
+modulate_color = Color(0.886275, 0.0588235, 0.152941, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uxjue"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e1nho"]
+texture = ExtResource("2_ouk20")
+modulate_color = Color(1, 1, 1, 0.392157)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_enotw"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mae5d"]
+texture = ExtResource("2_ouk20")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n8gyp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h7iuo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2ca2b"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_swciw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4qioa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_76q1f"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h7iuo"]
+texture = ExtResource("2_ouk20")
+modulate_color = Color(0.886275, 0.0588235, 0.152941, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j1ol7"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2ca2b"]
+texture = ExtResource("2_ouk20")
+modulate_color = Color(1, 1, 1, 0.392157)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hbboi"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ouk20"]
+texture = ExtResource("2_ouk20")
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lti8b")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(525.336, 259.691)
+scale = Vector2(1.2, 1.2)
+sprite_frames = SubResource("SpriteFrames_rkpqm")
+autoplay = "default"
+frame = 3
+frame_progress = 0.811107
+offset = Vector2(42.2201, 55.2576)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -86.0
+offset_top = -47.0
+offset_right = 86.0
+offset_bottom = 47.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2.01779, 2.20247)
+pivot_offset = Vector2(85.9304, 46.8975)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Start" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_focus_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_pressed_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_fonts/font = ExtResource("14_n8gyp")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h3ysa")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_p36rn")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_rd5mc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_k8pvj")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_jtv0f")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_qfkju")
+theme_override_styles/hover = SubResource("StyleBoxTexture_n8gyp")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_uxjue")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_e1nho")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_enotw")
+theme_override_styles/normal = SubResource("StyleBoxTexture_mae5d")
+text = "Start"
+
+[node name="Skin" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_focus_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_pressed_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_fonts/font = ExtResource("14_n8gyp")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_n8gyp")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_h7iuo")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_2ca2b")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_swciw")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_4qioa")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_76q1f")
+theme_override_styles/hover = SubResource("StyleBoxTexture_h7iuo")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_j1ol7")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2ca2b")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_hbboi")
+theme_override_styles/normal = SubResource("StyleBoxTexture_ouk20")
+text = " Change skin "
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Skin" to="." method="_on_skin_pressed"]
