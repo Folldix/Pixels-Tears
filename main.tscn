@@ -1,4 +1,4 @@
-[gd_scene load_steps=32 format=3 uid="uid://bq4xu6l8y4req"]
+[gd_scene load_steps=65 format=3 uid="uid://c3odjcg3drtak"]
 
 [ext_resource type="Texture2D" uid="uid://c3fpvw4dhs6to" path="res://Resource/Menu/menu1.jpg" id="1_qsp4k"]
 [ext_resource type="Texture2D" uid="uid://dufain7drui0x" path="res://Resource/Menu/menu2.jpg" id="2_kq58d"]
@@ -29,6 +29,25 @@
 [ext_resource type="Texture2D" uid="uid://b3wvwgeqg2unr" path="res://Resource/Sprite/up2.png" id="27_4w656"]
 [ext_resource type="Texture2D" uid="uid://bxiknekn5luek" path="res://Resource/Sprite/up4.png" id="28_e71vb"]
 [ext_resource type="Texture2D" uid="uid://cdtevfed8sbvl" path="res://Resource/Sprite/up3.png" id="29_rnkwl"]
+[ext_resource type="Texture2D" uid="uid://cjkp725j8y431" path="res://Resource/SpriteMale/Вниз 1.png" id="30_0n3wm"]
+[ext_resource type="Texture2D" uid="uid://ddlwm3gwwth5d" path="res://Resource/SpriteMale/Вниз 2.png" id="31_qnost"]
+[ext_resource type="Texture2D" uid="uid://cjctu0aid1kkk" path="res://Resource/SpriteMale/Вниз 4.png" id="32_wnkbs"]
+[ext_resource type="Texture2D" uid="uid://c8ayisb575fm4" path="res://Resource/SpriteMale/Вниз 3.png" id="33_f6a44"]
+[ext_resource type="Texture2D" uid="uid://b16s0haokqabd" path="res://Resource/SpriteMale/Ходьба влево 1.png" id="34_0cbny"]
+[ext_resource type="Texture2D" uid="uid://doldjpmmhmubq" path="res://Resource/SpriteMale/Ходьба влево 2.png" id="35_hrvbo"]
+[ext_resource type="Texture2D" uid="uid://ch6g7ym26eexd" path="res://Resource/SpriteMale/Ходьба влево 4.png" id="36_uypp3"]
+[ext_resource type="Texture2D" uid="uid://by8ocuni12s7h" path="res://Resource/SpriteMale/Ходьба влево 3.png" id="37_blkrb"]
+[ext_resource type="Texture2D" uid="uid://drwlorekkmkki" path="res://Resource/SpriteMale/Ходьба вправо 1.png" id="38_abqjc"]
+[ext_resource type="Texture2D" uid="uid://6b1c1y1i7ggd" path="res://Resource/SpriteMale/Ходьба вправо 2.png" id="39_6iyjs"]
+[ext_resource type="Texture2D" uid="uid://cwsmp63jl5wir" path="res://Resource/SpriteMale/Ходьба вправо 4.png" id="40_4w656"]
+[ext_resource type="Texture2D" uid="uid://dq3c6lfb1pqn0" path="res://Resource/SpriteMale/Ходьба вправо 3.png" id="41_e71vb"]
+[ext_resource type="Texture2D" uid="uid://dkxt0mrkuiiww" path="res://Resource/SpriteMale/Вверх 1.png" id="42_rnkwl"]
+[ext_resource type="Texture2D" uid="uid://i4vjg5rm5u74" path="res://Resource/SpriteMale/Вверх 2.png" id="43_vke2r"]
+[ext_resource type="Texture2D" uid="uid://dmsdnb1c2scwr" path="res://Resource/SpriteMale/Вверх 4.png" id="44_uit24"]
+[ext_resource type="Texture2D" uid="uid://dhddkqsk2kgf2" path="res://Resource/SpriteMale/Вверх 3.png" id="45_ruth0"]
+[ext_resource type="Script" uid="uid://y66c0l87dojm" path="res://pause_menu.gd" id="46_f6a44"]
+[ext_resource type="FontFile" uid="uid://0c8vge0uwk47" path="res://Resource/Font/alagard-12px-unicode.ttf" id="46_wnkbs"]
+[ext_resource type="Texture2D" uid="uid://cpduxl513ikua" path="res://Resource/Button/MenuButton.svg" id="47_f6a44"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vke2r"]
 animations = [{
@@ -74,6 +93,12 @@ animations = [{
 "speed": 10.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kq58d"]
+size = Vector2(16.6666, 14.1667)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qsp4k"]
+size = Vector2(16, 16.5)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_uit24"]
 resource_name = "move"
 animations = [{
@@ -103,8 +128,37 @@ animations = [{
 "texture": ExtResource("16_gngh3")
 }],
 "loop": true,
-"name": &"down",
-"speed": 10.0
+"name": &"female_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_hrvbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_hrvbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_hrvbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_hrvbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_hrvbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_hrvbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_hrvbo")
+}],
+"loop": true,
+"name": &"female_idle",
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -132,8 +186,8 @@ animations = [{
 "texture": ExtResource("21_0cbny")
 }],
 "loop": true,
-"name": &"left",
-"speed": 10.0
+"name": &"female_left",
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -161,8 +215,8 @@ animations = [{
 "texture": ExtResource("24_blkrb")
 }],
 "loop": true,
-"name": &"right",
-"speed": 10.0
+"name": &"female_right",
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -190,30 +244,312 @@ animations = [{
 "texture": ExtResource("28_e71vb")
 }],
 "loop": true,
-"name": &"up",
-"speed": 10.0
+"name": &"female_up",
+"speed": 5.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_rm4vd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_0n3wm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_qnost")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_0n3wm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_wnkbs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_0n3wm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_qnost")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_f6a44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_wnkbs")
+}],
+"loop": true,
+"name": &"male_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_e71vb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}],
+"loop": true,
+"name": &"male_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_0cbny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_hrvbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_0cbny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_uypp3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_0cbny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_hrvbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_blkrb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_uypp3")
+}],
+"loop": true,
+"name": &"male_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_6iyjs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_4w656")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_abqjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_6iyjs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_e71vb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_4w656")
+}],
+"loop": true,
+"name": &"male_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42_rnkwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_vke2r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_rnkwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_uit24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_rnkwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_vke2r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_ruth0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_uit24")
+}],
+"loop": true,
+"name": &"male_up",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wnkbs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f6a44"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0cbny"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hrvbo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uypp3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_blkrb"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_abqjc"]
+texture = ExtResource("47_f6a44")
+modulate_color = Color(0.886275, 0.0588235, 0.152941, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6iyjs"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4w656"]
+texture = ExtResource("47_f6a44")
+modulate_color = Color(1, 1, 1, 0.392157)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e71vb"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rnkwl"]
+texture = ExtResource("47_f6a44")
+
 [node name="Main" type="Node2D"]
+texture_filter = 1
 
 [node name="Map" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
 position = Vector2(525, 258)
 scale = Vector2(1.2, 1.2)
 sprite_frames = SubResource("SpriteFrames_vke2r")
 autoplay = "default"
 frame = 6
-frame_progress = 0.130807
 speed_scale = 0.7
 offset = Vector2(42.2201, 55.2576)
 
+[node name="Airplane" type="StaticBody2D" parent="Map"]
+texture_filter = 1
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Map/Airplane"]
+texture_filter = 1
+polygon = PackedVector2Array(-150.833, -26.6667, -150.833, -12.5, -146.667, -7.5, -128.333, -8.33334, -108.333, -15, -59.1667, -9.16667, -55.8333, -15.8333, -86.6667, -30, -85.8333, -35, -29.1667, -32.5, -20.8333, -23.3333, -14.1667, -24.1667, -14.1667, -32.5, -8.33334, -36.6667, -9.16669, -77.5, -15, -78.3333, -15.8333, -86.6667, -25, -86.6667, -32.5, -62.5, -75, -60.8333, -80, -51.6667, -86.6667, -50, -95.8333, -55.8333, -110.833, -50, -115, -52.5, -114.167, -62.5, -123.333, -55.8333, -134.167, -59.1667, -148.333, -59.1667, -150, -66.6667, -160, -59.1667, -160.833, -53.3333, -152.5, -49.1667, -146.667, -50, -138.333, -55, -135, -53.3333, -139.167, -40, -139.167, -32.5)
+one_way_collision_margin = 0.0
+
+[node name="FirstIsland" type="StaticBody2D" parent="Map"]
+texture_filter = 1
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Map/FirstIsland"]
+polygon = PackedVector2Array(-244.167, -130.833, 303.333, -130.833, 303.333, 245.833, -243.333, 245.833, -181.667, 91.6667, -165, 91.6667, -165, 139.167, -149.167, 139.167, -149.167, 172.5, -85, 172.5, -85, 186.667, 89.1666, 186.667, 89.1666, 170.833, 153.333, 170.833, 153.333, 122.5, 185.833, 122.5, 185.833, 105.833, 233.333, 105.833, 233.333, 41.6667, 217.5, 41.6667, 217.5, -15.8333, 201.667, -15.8333, 201.667, -22.5, 153.333, -22.5, 153.333, -62.5, 129.167, -62.5, 129.167, -86.6667, -149.167, -86.6667, -149.167, -70, -165.833, -70, -165, -37.5, -181.667, -37.5, -181.667, 91.6667, -244.167, 244.167)
+
+[node name="Fire" type="StaticBody2D" parent="Map"]
+texture_filter = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map/Fire"]
+position = Vector2(98.3332, 17.9167)
+shape = SubResource("RectangleShape2D_kq58d")
+
 [node name="Player" type="CharacterBody2D" parent="."]
+texture_filter = 3
 position = Vector2(511, 266)
 script = ExtResource("13_4lmeg")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player"]
-position = Vector2(-32, -12)
-scale = Vector2(0.496793, 0.525)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+position = Vector2(-44, -8.75)
+shape = SubResource("RectangleShape2D_qsp4k")
+one_way_collision_margin = 0.0
+
+[node name="female" type="AnimatedSprite2D" parent="Player"]
+position = Vector2(-45, -14)
+scale = Vector2(0.473, 0.5)
 sprite_frames = SubResource("SpriteFrames_uit24")
-animation = &"up"
-frame = 2
-frame_progress = 0.958491
+animation = &"female_idle"
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+zoom = Vector2(2.5, 2.5)
+limit_smoothed = true
+
+[node name="male" type="AnimatedSprite2D" parent="Player"]
+position = Vector2(-44, -13)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_rm4vd")
+animation = &"male_idle"
+
+[node name="PauseMenu" type="CanvasLayer" parent="."]
+visible = false
+script = ExtResource("46_f6a44")
+
+[node name="Panel" type="ColorRect" parent="PauseMenu"]
+texture_filter = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -139.0
+offset_top = -37.0
+offset_right = 11.0
+offset_bottom = 113.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.188235, 0.745098, 0.368627, 1)
+
+[node name="LabelPause" type="Label" parent="PauseMenu/Panel"]
+offset_left = 50.0
+offset_top = 3.0
+offset_right = 97.0
+offset_bottom = 26.0
+text = "Pause"
+horizontal_alignment = 1
+
+[node name="Continiue" type="Button" parent="PauseMenu/Panel"]
+offset_left = 21.0
+offset_top = 35.0
+offset_right = 128.0
+offset_bottom = 57.0
+theme_override_colors/font_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_focus_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_pressed_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_fonts/font = ExtResource("46_wnkbs")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wnkbs")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_f6a44")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0cbny")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_hrvbo")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_uypp3")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_blkrb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_abqjc")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_6iyjs")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4w656")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_e71vb")
+theme_override_styles/normal = SubResource("StyleBoxTexture_rnkwl")
+text = "Continiue"
+
+[node name="toMenu" type="Button" parent="PauseMenu/Panel"]
+offset_left = 22.0
+offset_top = 68.0
+offset_right = 129.0
+offset_bottom = 90.0
+theme_override_colors/font_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_focus_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_pressed_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_fonts/font = ExtResource("46_wnkbs")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wnkbs")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_f6a44")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0cbny")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_hrvbo")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_uypp3")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_blkrb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_abqjc")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_6iyjs")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4w656")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_e71vb")
+theme_override_styles/normal = SubResource("StyleBoxTexture_rnkwl")
+text = "to menu"

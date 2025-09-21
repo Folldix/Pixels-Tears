@@ -11,12 +11,20 @@ config_version=5
 [application]
 
 config/name="Pixels and Tears"
-run/main_scene="uid://bq4xu6l8y4req"
+run/main_scene="uid://cqi7dswxsrwe4"
 config/features=PackedStringArray("4.4", "GL Compatibility")
+run/max_fps=30
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameSettings="*res://GameSettings.gd"
 
 [display]
 
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=3
 window/stretch/mode="viewport"
 
 [input]

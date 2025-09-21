@@ -1,4 +1,4 @@
-[gd_scene load_steps=39 format=3 uid="uid://cqi7dswxsrwe4"]
+[gd_scene load_steps=67 format=3 uid="uid://cqi7dswxsrwe4"]
 
 [ext_resource type="Script" uid="uid://b7w7p6eykse03" path="res://MainMenu/menu.gd" id="1_lti8b"]
 [ext_resource type="Texture2D" uid="uid://c3fpvw4dhs6to" path="res://Resource/Menu/menu1.jpg" id="2_jspdm"]
@@ -15,6 +15,32 @@
 [ext_resource type="Texture2D" uid="uid://deow055p31pou" path="res://Resource/Menu/menu11.jpg" id="12_8uog0"]
 [ext_resource type="Texture2D" uid="uid://b147uxp1gei5h" path="res://Resource/Menu/menu12.jpg" id="13_k5x1w"]
 [ext_resource type="FontFile" uid="uid://0c8vge0uwk47" path="res://Resource/Font/alagard-12px-unicode.ttf" id="14_n8gyp"]
+[ext_resource type="Texture2D" uid="uid://drwlorekkmkki" path="res://Resource/SpriteMale/Ходьба вправо 1.png" id="16_2ca2b"]
+[ext_resource type="Texture2D" uid="uid://b0q0evqnjgi4o" path="res://Resource/Sprite/right3.png" id="17_4qioa"]
+[ext_resource type="Texture2D" uid="uid://bsw385u0inehq" path="res://Resource/Sprite/right1.png" id="17_swciw"]
+[ext_resource type="Texture2D" uid="uid://dm8ct7iregv4" path="res://Resource/Sprite/right2.png" id="18_ejdjx"]
+[ext_resource type="Texture2D" uid="uid://dq3c6lfb1pqn0" path="res://Resource/SpriteMale/Ходьба вправо 3.png" id="19_76q1f"]
+[ext_resource type="Texture2D" uid="uid://b3ackmt54huaj" path="res://Resource/Sprite/right4.png" id="19_yyhyt"]
+[ext_resource type="Texture2D" uid="uid://coy2qdnk1bw1m" path="res://Resource/Sprite/down1.png" id="20_ka5i1"]
+[ext_resource type="Texture2D" uid="uid://bs23c1xl54uir" path="res://Resource/Sprite/down2.png" id="21_ikr28"]
+[ext_resource type="Texture2D" uid="uid://yct3hm17bnlq" path="res://Resource/Sprite/down4.png" id="22_8sigw"]
+[ext_resource type="Texture2D" uid="uid://de3gccu5ayhhx" path="res://Resource/Sprite/left1.png" id="23_xolu8"]
+[ext_resource type="Texture2D" uid="uid://cdf216164wgdi" path="res://Resource/Sprite/left2.png" id="24_3sh5u"]
+[ext_resource type="Texture2D" uid="uid://b703cfgryitch" path="res://Resource/Sprite/left4.png" id="25_uoto8"]
+[ext_resource type="Texture2D" uid="uid://b4gug16qg7msp" path="res://Resource/Sprite/up1.png" id="26_dipcx"]
+[ext_resource type="Texture2D" uid="uid://b3wvwgeqg2unr" path="res://Resource/Sprite/up2.png" id="27_acrte"]
+[ext_resource type="Texture2D" uid="uid://bxiknekn5luek" path="res://Resource/Sprite/up4.png" id="28_hfmok"]
+[ext_resource type="Texture2D" uid="uid://6b1c1y1i7ggd" path="res://Resource/SpriteMale/Ходьба вправо 2.png" id="31_ooa5l"]
+[ext_resource type="Texture2D" uid="uid://cwsmp63jl5wir" path="res://Resource/SpriteMale/Ходьба вправо 4.png" id="32_dsq0c"]
+[ext_resource type="Texture2D" uid="uid://cjkp725j8y431" path="res://Resource/SpriteMale/Вниз 1.png" id="33_4fxk6"]
+[ext_resource type="Texture2D" uid="uid://ddlwm3gwwth5d" path="res://Resource/SpriteMale/Вниз 2.png" id="34_6kghi"]
+[ext_resource type="Texture2D" uid="uid://cjctu0aid1kkk" path="res://Resource/SpriteMale/Вниз 4.png" id="35_iqlr0"]
+[ext_resource type="Texture2D" uid="uid://b16s0haokqabd" path="res://Resource/SpriteMale/Ходьба влево 1.png" id="36_iqmi0"]
+[ext_resource type="Texture2D" uid="uid://doldjpmmhmubq" path="res://Resource/SpriteMale/Ходьба влево 2.png" id="37_nxpab"]
+[ext_resource type="Texture2D" uid="uid://ch6g7ym26eexd" path="res://Resource/SpriteMale/Ходьба влево 4.png" id="38_u2mtr"]
+[ext_resource type="Texture2D" uid="uid://dkxt0mrkuiiww" path="res://Resource/SpriteMale/Вверх 1.png" id="39_0lvut"]
+[ext_resource type="Texture2D" uid="uid://i4vjg5rm5u74" path="res://Resource/SpriteMale/Вверх 2.png" id="40_oqoeb"]
+[ext_resource type="Texture2D" uid="uid://dhddkqsk2kgf2" path="res://Resource/SpriteMale/Вверх 3.png" id="41_e2v1d"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rkpqm"]
 animations = [{
@@ -114,6 +140,153 @@ modulate_color = Color(1, 1, 1, 0.392157)
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ouk20"]
 texture = ExtResource("2_ouk20")
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_j1ol7"]
+resource_name = "move"
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_swciw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_swciw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_swciw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_swciw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_swciw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_swciw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_4qioa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_swciw")
+}],
+"loop": true,
+"name": &"female_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_swciw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ejdjx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_yyhyt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ka5i1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ikr28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_8sigw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_xolu8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_3sh5u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_uoto8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_dipcx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_acrte")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_hfmok")
+}],
+"loop": true,
+"name": &"female_preview",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h3ysa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_2ca2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2ca2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2ca2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2ca2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2ca2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2ca2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_76q1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2ca2b")
+}],
+"loop": true,
+"name": &"male_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_2ca2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_ooa5l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_dsq0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_4fxk6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_6kghi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_iqlr0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_iqmi0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_nxpab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_u2mtr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_0lvut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_oqoeb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_e2v1d")
+}],
+"loop": true,
+"name": &"male_preview",
+"speed": 5.0
+}]
+
 [node name="Menu" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -122,39 +295,41 @@ anchor_bottom = 1.0
 offset_top = -2.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(1.1154, 1.11361)
 script = ExtResource("1_lti8b")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="Menu-map" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
 position = Vector2(525.336, 259.691)
 scale = Vector2(1.2, 1.2)
 sprite_frames = SubResource("SpriteFrames_rkpqm")
 autoplay = "default"
-frame = 3
-frame_progress = 0.811107
+frame = 7
 offset = Vector2(42.2201, 55.2576)
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MainOptionsContainer" type="MarginContainer" parent="."]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -86.0
-offset_top = -47.0
-offset_right = 86.0
-offset_bottom = 47.0
+offset_left = -189.102
+offset_top = -53.0
+offset_right = -17.1016
+offset_bottom = 53.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(2.01779, 2.20247)
 pivot_offset = Vector2(85.9304, 46.8975)
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+[node name="StartOptions" type="VBoxContainer" parent="MainOptionsContainer"]
+texture_filter = 1
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="Start" type="Button" parent="MarginContainer/VBoxContainer"]
+[node name="Start" type="Button" parent="MainOptionsContainer/StartOptions"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.0823529, 0.341176, 0.141176, 1)
 theme_override_colors/font_focus_color = Color(0.0823529, 0.341176, 0.141176, 1)
@@ -173,7 +348,7 @@ theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_enotw")
 theme_override_styles/normal = SubResource("StyleBoxTexture_mae5d")
 text = "Start"
 
-[node name="Skin" type="Button" parent="MarginContainer/VBoxContainer"]
+[node name="Skin" type="Button" parent="MainOptionsContainer/StartOptions"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.0823529, 0.341176, 0.141176, 1)
 theme_override_colors/font_focus_color = Color(0.0823529, 0.341176, 0.141176, 1)
@@ -192,5 +367,90 @@ theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_hbboi")
 theme_override_styles/normal = SubResource("StyleBoxTexture_ouk20")
 text = " Change skin "
 
-[connection signal="pressed" from="MarginContainer/VBoxContainer/Start" to="." method="_on_start_pressed"]
-[connection signal="pressed" from="MarginContainer/VBoxContainer/Skin" to="." method="_on_skin_pressed"]
+[node name="SkinsContainer" type="MarginContainer" parent="."]
+visible = false
+texture_filter = 1
+layout_mode = 0
+offset_left = 457.233
+offset_top = 319.681
+offset_right = 607.233
+offset_bottom = 469.681
+
+[node name="SkinChange" type="VBoxContainer" parent="SkinsContainer"]
+texture_filter = 1
+layout_mode = 2
+alignment = 1
+
+[node name="Back" type="Button" parent="SkinsContainer/SkinChange"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_focus_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_pressed_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_fonts/font = ExtResource("14_n8gyp")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h3ysa")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_p36rn")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_rd5mc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_k8pvj")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_jtv0f")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_qfkju")
+theme_override_styles/hover = SubResource("StyleBoxTexture_n8gyp")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_uxjue")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_e1nho")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_enotw")
+theme_override_styles/normal = SubResource("StyleBoxTexture_mae5d")
+text = "back"
+
+[node name="femalebutton" type="Button" parent="SkinsContainer/SkinChange"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_focus_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_pressed_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_fonts/font = ExtResource("14_n8gyp")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h3ysa")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_p36rn")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_rd5mc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_k8pvj")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_jtv0f")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_qfkju")
+theme_override_styles/hover = SubResource("StyleBoxTexture_n8gyp")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_uxjue")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_e1nho")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_enotw")
+theme_override_styles/normal = SubResource("StyleBoxTexture_mae5d")
+text = "female"
+
+[node name="malebutton" type="Button" parent="SkinsContainer/SkinChange"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_focus_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_colors/font_pressed_color = Color(0.0823529, 0.341176, 0.141176, 1)
+theme_override_fonts/font = ExtResource("14_n8gyp")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h3ysa")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_p36rn")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_rd5mc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_k8pvj")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_jtv0f")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_qfkju")
+theme_override_styles/hover = SubResource("StyleBoxTexture_n8gyp")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_uxjue")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_e1nho")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_enotw")
+theme_override_styles/normal = SubResource("StyleBoxTexture_mae5d")
+text = "male"
+
+[node name="femalePreview" type="AnimatedSprite2D" parent="SkinsContainer/SkinChange"]
+position = Vector2(135.377, 10.7758)
+scale = Vector2(1, 1.057)
+sprite_frames = SubResource("SpriteFrames_j1ol7")
+animation = &"female_preview"
+
+[node name="malePreview" type="AnimatedSprite2D" parent="SkinsContainer/SkinChange"]
+position = Vector2(20.6203, 11.6738)
+sprite_frames = SubResource("SpriteFrames_h3ysa")
+animation = &"male_preview"
+
+[connection signal="pressed" from="MainOptionsContainer/StartOptions/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="MainOptionsContainer/StartOptions/Skin" to="." method="_on_skin_pressed"]
+[connection signal="pressed" from="SkinsContainer/SkinChange/Back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="SkinsContainer/SkinChange/femalebutton" to="." method="_on_femalebutton_pressed"]
+[connection signal="pressed" from="SkinsContainer/SkinChange/malebutton" to="." method="_on_malebutton_pressed"]
